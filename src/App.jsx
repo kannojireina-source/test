@@ -83,6 +83,7 @@ function App() {
                 <button onClick={() => edit(index)}>編集</button>
 
                 <button >どくさいスイッチ<button/>
+                <button>スイッチ５<button/>
                 <button onClick={() => del(index)}>削除</button>
               </>
             )}
